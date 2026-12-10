@@ -26,7 +26,7 @@
   "license": "MIT",
   "description": "language translation",
   "dependencies": {
-    "@iamtraction/google-translate": "^2.0.1",
+    "@iamtraction/google-translate": "^3.0.0",
     "chalk": "^4.1.2",
     "commander": "^13.1.0",
     "ora": "5.4.1",
